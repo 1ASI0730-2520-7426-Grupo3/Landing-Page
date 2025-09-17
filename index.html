@@ -1,0 +1,607 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CoolGym | Smart Management of Fitness Equipment</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <meta name="description"
+        content="CoolGym - Marketplace y plataforma para gestionar, monitorear y mantener equipos fitness inteligentes con métricas en tiempo real.">
+
+</head>
+<body>
+<!-- Header -->
+<header>
+    <div class="container">
+        <div class="logo">
+            <img src="assets\images\CoolGymImage.png" alt="CoolGym Logo" id="logo"/>
+            <h1>CoolGym</h1>
+        </div>
+        <nav>
+            <button class="mobile-menu-btn" aria-label="Open menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            <ul class="nav-menu">
+                <li><a href="#start">Home</a></li>
+                <li><a href="#features">Features</a></li>
+                <li><a href="#benefits">Benefits</a></li>
+                <li><a href="#about-us">About us</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+        <div class="cta-buttons">
+            <a href="" target="_blank" class="btn btn-secondary">Launch Prototype</a>
+            <button type="button" id="language-toggle" class="btn btn-outline language-btn">EN</button>
+
+        </div>
+    </div>
+</header>
+<!-- Hero Section -->
+<section id="start" class="hero">
+    <div class="container">
+        <div class="hero-content">
+            <h2>Intelligent Management of Fitness Equipment</h2>
+            <p>We connect gyms and trainers with equipment providers to rent, buy or lease smart machines with real-time monitoring and preventive maintenance.</p>
+            <div class="hero-cta">
+                <a href="#" target="_blank" class="btn btn-primary btn-large">Try it now</a>
+                <a href="#how-it-works" class="btn btn-outline">How does it work?</a>
+            </div>
+        </div>
+        <div class="hero-image">
+            <img src="assets\images\CoolGymLandingHero.png"
+                 alt="CoolGym dashboard showing real-time usage and status of equipment">
+        </div>
+    </div>
+    <div class="hero-clients">
+        <div class="container">
+            <p>They trust in us</p>
+            <div class="client-logos">
+
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT8rQ4zIe2RqBWv4T4rKwdKUW6PdNy6nkQBWg&s" alt="Client logo 1">
+                <img src="https://marketingmobileperu.com/wp-content/uploads/2014/07/sportlife02.jpg" alt="Client logo 2">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ5hysIJWGD1F-ksTUvG7LmVwiDhArtHh3mow&s" alt="Client logo 3">
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- For whom -->
+<section id="for-whom" class="for-whom">
+  <div class="container">
+    <h2 class="section-title">Who is CoolGym for?</h2>
+
+    <div class="audience-cards">
+      <div class="card">
+        <div class="card-icon"><i class="fas fa-dumbbell"></i></div>
+        <h3>Gyms & Trainers</h3>
+        <p>Access modern smart equipment without large upfront costs and manage usage, wear and energy in one place.</p>
+      </div>
+
+      <div class="card">
+        <div class="card-icon"><i class="fas fa-industry"></i></div>
+        <h3>Equipment Providers</h3>
+        <p>Offer sales, rentals and leasing with connected telemetry, preventive maintenance and recurring revenue.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Features Section -->
+<section id="features" class="features">
+    <div class="container">
+        <h2 class="section-title">Key Features</h2>
+        <div class="features-grid">
+            <div class="feature">
+                <div class="feature-icon">
+                    <i class="fas fa-chart-line"></i>
+                </div>
+                <h3>Real-Time Monitoring</h3>
+                <p>Track usage sessions, wear indicators and energy consumption of every machine.</p>
+            </div>
+            <div class="feature">
+                <div class="feature-icon">
+                    <i class="fas fa-file-alt"></i>
+                </div>
+                <h3>Performance Reports</h3>
+                <p>Automatically generate insights for utilization, uptime and energy savings.</p>
+            </div>
+            <div class="feature">
+                <div class="feature-icon">
+                    <i class="fas fa-bell"></i>
+                </div>
+                <h3>Automated Alerts</h3>
+                <p>Notifications for faults, abnormal behavior and preventive maintenance windows.</p>
+            </div>
+            <div class="feature">
+                <div class="feature-icon">
+                    <i class="fas fa-history"></i>
+                </div>
+                <h3>Performance History</h3>
+                <p>Complete record of the historical operation of each piece of equipment.</p>
+            </div>
+            <div class="feature">
+                <div class="feature-icon">
+                    <i class="fas fa-calendar-check"></i>
+                </div>
+                <h3>Scheduled Maintenance</h3>
+                <p>Intelligent planning of preventive maintenance.</p>
+            </div>
+            <div class="feature">
+                <div class="feature-icon">
+                    <i class="fas fa-users"></i>
+                </div>
+                <h3>Connection with Technicians</h3>
+                <p>Direct access to specialized professionals in your area.</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Benefits Section -->
+<section id="benefits" class="benefits">
+    <div class="container">
+        <h2 class="section-title">Benefits</h2>
+        <div class="benefits-tabs">
+            <div class="tabs-header">
+                <button class="tab-btn active" data-target="gyms">For Gyms & Trainers</button>
+                <button class="tab-btn" data-target="providers">For Providers</button>
+            </div>
+            <div class="tabs-content">
+                <div class="tab-content active" id="gyms">
+                    <div class="benefit-list">
+                        <div class="benefit-item"><i class="fas fa-check-circle"></i><p>Lower CAPEX via rental/leasing</p></div>
+                        <div class="benefit-item"><i class="fas fa-check-circle"></i><p>Fewer breakdowns with preventive maintenance</p></div>
+                        <div class="benefit-item"><i class="fas fa-check-circle"></i><p>Energy usage optimization</p></div>
+                        <div class="benefit-item"><i class="fas fa-check-circle"></i><p>Better member experience & uptime</p></div>
+                        <div class="benefit-item"><i class="fas fa-check-circle"></i><p>Data-driven equipment renewal</p></div>
+                    </div>
+                    <div class="benefit-image">
+                        <img src="./assets/images/placeholder-benefits-gyms.png" alt="CoolGym dashboard for gyms and trainers">
+                    </div>
+                </div>
+                <div class="tab-content" id="providers">
+                    <div class="benefit-list">
+                        <div class="benefit-item"><i class="fas fa-check-circle"></i><p>Recurring revenue (rental & leasing)</p></div>
+                        <div class="benefit-item"><i class="fas fa-check-circle"></i><p>Telemetry to offer proactive service</p></div>
+                        <div class="benefit-item"><i class="fas fa-check-circle"></i><p>Fleet management & client history</p></div>
+                        <div class="benefit-item"><i class="fas fa-check-circle"></i><p>Automated reports for SLA compliance</p></div>
+                        <div class="benefit-item"><i class="fas fa-check-circle"></i><p>Upsell & contract renewals on time</p></div>
+                    </div>
+                    <div class="benefit-image">
+                        <img src="./assets/images/placeholder-benefits-providers.png"
+                            alt="CoolGym provider console">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+<!-- Video CTA Section-->
+<section id="video-demo" class="video-cta">
+    <div class="container">
+        <div class="video-cta-content">
+            <div class="video-text">
+                <h2 class="section-title" data-i18n="video_cta_title">See CoolGym in Action</h2>
+                <p data-i18n="video_cta_subtitle">Watch how our smart gym-equipment platform works and why customers trust us to maximize uptime and ROI.</p>
+                <div class="video-benefits">
+                    <div class="video-benefit">
+                        <i class="fas fa-play-circle"></i>
+                        <span data-i18n="video_benefit_1">Product overview</span>
+                    </div>
+                    <div class="video-benefit">
+                        <i class="fas fa-chart-line"></i>
+                        <span data-i18n="video_benefit_2">Real dashboard walkthrough</span>
+                    </div>
+                </div>
+                <div class="video-cta-buttons">
+                    <a href="#" target="_blank" class="btn btn-primary btn-large" data-i18n="try_free_demo">Try it now</a>
+                    <a href="#demo" class="btn btn-outline" data-i18n="request_consultation">Request Consultation</a>
+                </div>
+            </div>
+            <div class="video-container">
+                <div class="video-placeholder" id="video-placeholder">
+                    <div class="video-thumbnail">
+                        <img src="./assets/images/Opera%20Instantánea_2025-06-21_183659_www.youtube.com.png" alt="CoolGym Demo Video Thumbnail" id="video-thumbnail-img">
+                        <div class="play-button" role="button" tabindex="0" aria-label="Play video">
+                            <i class="fas fa-play"></i>
+                        </div>
+                    </div>
+                    <div class="video-info">
+                        <h4 data-i18n="video_title">CoolGym: Smart Fitness Management</h4>
+                        <p data-i18n="video_duration">Duration: 2:36</p>
+                    </div>
+                </div>
+                <!-- YouTube embed will replace placeholder when clicked -->
+                <div class="youtube-embed hidden" id="youtube-embed">
+                    <iframe
+                            width="560"
+                            height="315"
+                            src="https://www.youtube.com/watch?v=NcfqZRuRflI&feature"
+                            title="OsitoPolar Demo Video"
+                            frameborder="0"
+                            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+                            allowfullscreen>
+                    </iframe>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+<!-- How it works Section -->
+<section id="how-it-works" class="how-it-works">
+    <div class="container">
+        <h2 class="section-title">How Does it Work?</h2>
+        <div class="steps">
+            <div class="step">
+                <div class="step-number">1</div>
+                <div class="step-content">
+                    <h3>Connect your machines</h3>
+                    <p>Pair smart bikes, treadmills and ellipticals to the platform.</p>
+                </div>
+            </div>
+            <div class="step">
+                <div class="step-number">2</div>
+                <div class="step-content">
+                    <h3>Automatic monitoring</h3>
+                    <p>Our system begins collecting and analyzing data in real-time.</p>
+                </div>
+            </div>
+            <div class="step">
+                <div class="step-number">3</div>
+                <div class="step-content">
+                    <h3>Receive alerts</h3>
+                    <p>We notify you of any anomalies or maintenance needs.</p>
+                </div>
+            </div>
+            <div class="step">
+                <div class="step-number">4</div>
+                <div class="step-content">
+                    <h3>Contact with Companie's technicians</h3>
+                    <p>Schedule trusted technicians from partner providers right away.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section id="about-us" class="about">
+    <div class="container">
+        <h2 class="section-title" data-i18n="about_us_title">About CoolGym</h2>
+        <div class="about-content">
+            <div class="about-text">
+                <div class="mission-vision">
+                    <div class="mission">
+                        <h3 data-i18n="mission_title">Mission</h3>
+                        <p data-i18n="mission_desc">Modernize the fitness industry by connecting providers with gyms and trainers through smart equipment, telemetry and preventive maintenance.</p>
+                    </div>
+                    <div class="vision">
+                        <h3 data-i18n="vision_title">Vision</h3>
+                        <p data-i18n="vision_desc">Become the leading platform for connected gym equipment management in LATAM.</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Reusable Video Component for Team -->
+            <div class="about-media">
+                <div class="team-video-container">
+                    <div class="video-placeholder team-video" id="team-video-placeholder">
+                        <div class="video-thumbnail">
+                            <img src="./assets/images/OsitoPolar-Team.jpg" alt="CoolGym Team" id="team-video-thumbnail">
+                            <div class="play-button team-play-btn" role="button" tabindex="0" aria-label="Play team introduction video" data-i18n-attr="aria-label:play_team_video">
+                                <i class="fas fa-play"></i>
+                            </div>
+                            <div class="video-overlay">
+                                <div class="overlay-content">
+                                    <h4 data-i18n="team_video_title">Meet Our Team</h4>
+                                    <p data-i18n="team_video_subtitle">Get to know the people behind CoolGym</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- YouTube embed for team video -->
+                    <div class="youtube-embed hidden" id="team-youtube-embed">
+                        <iframe
+                                width="560"
+                                height="315"
+                                src=""
+                                title="CoolGym Team Introduction"
+                                frameborder="0"
+                                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+                                allowfullscreen>
+                        </iframe>
+                    </div>
+
+                    <!-- Fallback when no video available -->
+                    <div class="no-video-message hidden" id="no-video-message">
+                        <div class="message-content">
+                            <i class="fas fa-video-slash"></i>
+                            <h4 data-i18n="no_video_title">Video Coming Soon</h4>
+                            <p data-i18n="no_video_message">We're preparing an exciting team introduction video. Stay tuned!</p>
+                            <button class="btn btn-outline btn-small" onclick="resetTeamVideo()" data-i18n="back_to_photo">Back to Photo</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section id="pricing" class="pricing">
+    <div class="container">
+        <h2 class="section-title">Pricing Plans</h2>
+        <div class="pricing-tabs">
+            <div class="tabs-header">
+                <button class="tab-btn active" data-target="users">For Users</button>
+                <button class="tab-btn" data-target="providers">For Providers</button>
+            </div>
+            <div class="tabs-content">
+                <!-- Users Plans -->
+                <div class="tab-content active" id="users">
+                    <div class="pricing-cards">
+                        <!-- Basic Plan -->
+                        <div class="plan-card">
+                            <h3 class="plan-title">Basic</h3>
+                            <p class="plan-price">$18.99 USD<span>/month</span></p>
+                            <p class="plan-subtitle">Up to 6 machines</p>
+                            <ul class="plan-features">
+                                <li>Real-time temperature monitoring</li>
+                                <li>Critical-fault email alerts</li>
+                                <li>Remote on/off control</li>
+                                <li>Maintenance history log</li>
+                                <li>Email support</li>
+                            </ul>
+                        </div>
+                        <!-- Standard Plan -->
+                        <div class="plan-card">
+                            <h3 class="plan-title">Standard</h3>
+                            <p class="plan-price">$35.13 USD<span>/month</span></p>
+                            <p class="plan-subtitle">Up to 12 machines</p>
+                            <ul class="plan-features">
+                                <li>Everything in Basic</li>
+                                <li>Advanced monitoring (energy, usage)</li>
+                                <li>Remote settings adjustment</li>
+                                <li>Monthly energy reports</li>
+                                <li>Scheduled maintenance</li>
+                            </ul>
+                        </div>
+                        <!-- Premium Plan -->
+                        <div class="plan-card">
+                            <h3 class="plan-title">Premium</h3>
+                            <p class="plan-price">$67.56 USD<span>/month</span></p>
+                            <p class="plan-subtitle">Up to 24 machines</p>
+                            <ul class="plan-features">
+                                <li>Everything in Standard</li>
+                                <li>Full monitoring (usage, energy, run-time)</li>
+                                <li>Auto-scheduled preventive maintenance</li>
+                                <li>Exclusive analytics dashboard</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Providers Plans -->
+                <div class="tab-content" id="providers">
+                    <div class="pricing-cards">
+                        <div class="plan-card">
+                            <h3 class="plan-title">Small Company</h3>
+                            <p class="plan-price">$40.51 USD<span>/month</span></p>
+                            <p class="plan-subtitle">Manage up to 10 clients</p>
+                            <ul class="plan-features">
+                                <li>Client & unit management</li>
+                                <li>Technician visit scheduling</li>
+                                <li>Basic technical reports</li>
+                                <li>Client-fault notifications</li>
+                                <li>Service history log</li>
+                                <li>Email support</li>
+                            </ul>
+                        </div>
+                        <!-- Medium Company -->
+                        <div class="plan-card">
+                            <h3 class="plan-title">Medium Company</h3>
+                            <p class="plan-price">$81.08 USD<span>/month</span></p>
+                            <p class="plan-subtitle">Up to 30 clients</p>
+                            <ul class="plan-features">
+                                <li>Everything in Small Company</li>
+                                <li>Detailed technical reports</li>
+                                <li>Tech performance metrics</li>
+                                <li>Client feedback surveys</li>
+                                <li>Service dashboard</li>
+                                <li>Priority support</li>
+                            </ul>
+                        </div>
+                        <!-- Enterprise Premium -->
+                        <div class="plan-card">
+                            <h3 class="plan-title">Enterprise Premium</h3>
+                            <p class="plan-price">$162.16 USD<span>/month</span></p>
+                            <p class="plan-subtitle">Unlimited clients</p>
+                            <ul class="plan-features">
+                                <li>Everything in Medium Company</li>
+                                <li>Advanced admin dashboard</li>
+                                <li>Predictive maintenance alerts</li>
+                                <li>Historical data exports</li>
+                                <li>Custom reporting & branding</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Testimonials Section -->
+<section class="testimonials">
+    <div class="container">
+        <h2 class="section-title">What Our Clients Say</h2>
+        <div class="testimonial-slider">
+            <div class="testimonial active">
+                <div class="testimonial-content">
+                    <p>"CoolGym helped us reduce machine downtime and energy costs significantly. Our members noticed the difference."</p>
+                    <div class="testimonial-author">
+                        <img src="./assets/images/thispersondoesnotexist2.jpg" alt="Client photo">
+                        <div>
+                            <h4>Carla Mendoza</h4>
+                            <p>Gym Operations Manager</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="testimonial">
+                <div class="testimonial-content">
+                    <p>"As a provider, telemetry lets us offer proactive maintenance and renew contracts on time. Game changer."</p>
+                    <div class="testimonial-author">
+                        <img src="./assets/images/thispersondoesnotexist1.jpg" alt="Client photo">
+                        <div>
+                            <h4>Laura Sánchez</h4>
+                            <p>Equipment Provider</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="testimonial">
+                <div class="testimonial-content">
+                    <p>"Real-time usage data and alerts improved our planning and budgeting. We recommend it to any gym."</p>
+                    <div class="testimonial-author">
+                        <img src="./assets/images/thispersondoesnotexist.jpg" alt="Client photo">
+                        <div>
+                            <h4>Miguel Prado</h4>
+                            <p>Studio Owner</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="testimonial-controls">
+            <button class="prev-btn" aria-label="Previous Testimonial"><i class="fas fa-chevron-left"></i></button>
+            <div class="testimonial-dots">
+                <span class="dot active" data-index="0"></span>
+                <span class="dot" data-index="1"></span>
+                <span class="dot" data-index="2"></span>
+            </div>
+            <button class="next-btn" aria-label="Next Testimonial"><i class="fas fa-chevron-right"></i></button>
+        </div>
+    </div>
+</section>
+
+<!-- CTA Section -->
+
+<section id="demo" class="cta-section">
+    <div class="container">
+        <div class="cta-content">
+            <h2>Ready to optimize your fitness equipment management?</h2>
+            <p>Request a free demo and discover how CoolGym can power your business.</p>
+
+            <form id="demo-form" class="demo-form">
+                <div class="form-group">
+                    <input type="text" id="name" name="name" placeholder="Full name" required autocomplete="name">
+                    <span class="form-error" id="name-error"></span>
+                </div>
+
+                <div class="form-group">
+                    <input type="email" id="email" name="email" placeholder="Email" required autocomplete="email">
+                    <span class="form-error" id="email-error"></span>
+                </div>
+
+                <div class="form-group">
+                    <input type="tel" id="phone" name="phone" placeholder="Phone" required autocomplete="tel">
+                    <span class="form-error" id="phone-error"></span>
+                </div>
+
+                <button type="submit" class="btn btn-primary btn-large">Request Demo</button>
+            </form>
+
+            <div id="form-success" class="form-success hidden">
+                <i class="fas fa-check-circle"></i>
+                <p>Thank you for your interest! We will contact you soon to coordinate your demo.</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Footer -->
+<footer id="contact">
+    <div class="container">
+        <div class="footer-content">
+            <div class="footer-logo">
+                <h3>CoolGym</h3>
+                <p>Smart management of fitness equipment</p>
+            </div>
+            <div class="footer-links">
+                <div class="footer-column">
+                    <h4>Company</h4>
+                    <ul>
+                        <li><a href="#about-us">About us</a></li>
+                        <li><a href="#team">Our team</a></li>
+                        <li><a href="#blog">Blog</a></li>
+                        <li><a href="#press">Press</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h4>Solutions</h4>
+                    <ul>
+                        <li><a href="#businesses">For gyms & trainers</a></li>
+                        <li><a href="#suppliers">For providers</a></li>
+                        <li><a href="#pricing">Pricing</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h4>Support</h4>
+                    <ul>
+                        <li><a href="#help">Help center</a></li>
+                        <li><a href="#tutorials">Tutorials</a></li>
+                        <li><a href="#faq">FAQ</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h4>Contact</h4>
+                    <ul class="contact-info">
+                        <li><i class="fas fa-map-marker-alt"></i> Av. La Marina 2810, Lima, Peru</li>
+                        <li><i class="fas fa-phone"></i> +51 123 456 789</li>
+                        <li><i class="fas fa-envelope"></i> info@coolgym.com</li>
+                    </ul>
+                    <div class="social-media">
+                        <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                        <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                        <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; <span id="year"></span> CoolGym. All rights reserved.</p>
+            <div class="legal-links">
+                <a href="#terms">Terms and conditions</a>
+                <a href="#privacy">Privacy policy</a>
+                <a href="#cookies">Cookie policy</a>
+            </div>
+        </div>
+    </div>
+</footer>
+
+<!-- Back to Top Button -->
+<button id="back-to-top" aria-label="Back to top">
+    <i class="fas fa-arrow-up"></i>
+</button>
+
+<!-- Cookie Consent -->
+<div id="cookie-consent" class="cookie-consent">
+    <div class="container">
+        <p>We use cookies to improve your experience on our website. <a href="#cookies">More information</a></p>
+        <div class="cookie-buttons">
+            <button id="cookie-accept" class="btn btn-primary">Accept</button>
+            <button id="cookie-decline" class="btn btn-outline">Decline</button>
+        </div>
+    </div>
+</div>
+
+<script defer src="languages.js"></script>
+<script defer src="script.js"></script>
+
+</body>
+</html>
