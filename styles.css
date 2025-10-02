@@ -518,7 +518,7 @@ nav {
 
 .about-text {
     flex: 1;
-    min-width: 0; /* Prevents flex overflow */
+    min-width: 0;
 }
 
 .mission-vision {
@@ -551,7 +551,7 @@ nav {
 }
 
 .mission h3::before {
-    content: '\f140'; /* Font Awesome target icon */
+    content: '\f140';
     font-family: 'Font Awesome 6 Free';
     font-weight: 900;
     font-size: 1.2rem;

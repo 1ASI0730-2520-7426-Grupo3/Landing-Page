@@ -1,9 +1,6 @@
-﻿/* languages.js — CoolGym i18n (EN ↔ ES) */
-
-// 1) Diccionario de traducciones (solo ES; EN es el original del HTML)
+﻿
 const i18n = {
   es: {
-    // Header & nav
     nav_home: "Inicio",
     nav_features: "Funcionalidades",
     nav_benefits: "Beneficios",
@@ -11,7 +8,7 @@ const i18n = {
     nav_contact: "Contacto",
     launch_prototype: "Lanzar prototipo",
 
-    // Hero
+    
     hero_title: "Gestión Inteligente de Equipos Fitness",
     hero_subtitle:
       "Conectamos gimnasios y entrenadores con proveedores para alquilar, comprar o arrendar máquinas inteligentes con monitoreo en tiempo real y mantenimiento preventivo.",
@@ -19,7 +16,6 @@ const i18n = {
     hero_how_works: "¿Cómo funciona?",
     trust_us: "Confían en nosotros",
 
-    // For whom
     for_whom_title: "¿Para quién es CoolGym?",
     for_whom_gyms_title: "Gimnasios y Entrenadores",
     for_whom_gyms_desc:
@@ -28,7 +24,6 @@ const i18n = {
     for_whom_providers_desc:
       "Ofrece ventas, alquileres y leasing con telemetría conectada, mantenimiento preventivo e ingresos recurrentes.",
 
-    // Features
     features_title: "Funcionalidades Clave",
     f_monitoring_title: "Monitoreo en Tiempo Real",
     f_monitoring_desc:
@@ -48,8 +43,7 @@ const i18n = {
     f_techs_desc:
       "Acceso directo a profesionales especializados en tu zona.",
 
-    // Benefits
-    benefits_title: "Beneficios",
+      benefits_title: "Beneficios",
     benefits_tab_gyms: "Para Gimnasios y Entrenadores",
     benefits_tab_providers: "Para Proveedores",
 
@@ -65,7 +59,6 @@ const i18n = {
     b_prov_4: "Reportes automáticos para cumplimiento de SLAs",
     b_prov_5: "Upsell y renovaciones de contrato a tiempo",
 
-    // Video CTA
     vcta_title: "Mira CoolGym en Acción",
     vcta_subtitle:
       "Observa cómo funciona nuestra plataforma para equipos de gimnasio inteligentes y por qué los clientes confían en nosotros para maximizar el uptime y el ROI.",
@@ -76,7 +69,6 @@ const i18n = {
     vcta_video_title: "CoolGym: Gestión Inteligente de Fitness",
     vcta_video_duration: "Duración: 2:36",
 
-    // How it works
     how_title: "¿Cómo Funciona?",
     how_1_title: "Conecta tus máquinas",
     how_1_desc:
@@ -91,7 +83,6 @@ const i18n = {
     how_4_desc:
       "Agenda de inmediato técnicos de confianza de proveedores asociados.",
 
-    // About
     about_title: "Sobre CoolGym",
     mission_title: "Misión",
     mission_desc:
@@ -100,7 +91,6 @@ const i18n = {
     vision_desc:
       "Convertirnos en la plataforma líder en LATAM para la gestión de equipos de gimnasio conectados.",
 
-    // Pricing
     pricing_title: "Planes de Precios",
     pricing_tab_users: "Para Usuarios",
     pricing_tab_providers: "Para Proveedores",
@@ -158,7 +148,6 @@ const i18n = {
     pf_p_e4: "Exportación de datos históricos",
     pf_p_e5: "Reportes personalizados y marca propia",
 
-    // Testimonials
     testi_title: "Lo que dicen nuestros clientes",
     t1: "“CoolGym nos ayudó a reducir significativamente el tiempo fuera de servicio y los costos de energía. Nuestros miembros notaron la diferencia.”",
     t2: "“Como proveedor, la telemetría nos permite ofrecer mantenimiento proactivo y renovar contratos a tiempo. Un cambio de juego.”",
@@ -169,7 +158,6 @@ const i18n = {
     prev_testimonial: "Testimonio anterior",
     next_testimonial: "Siguiente testimonio",
 
-    // CTA final
     cta_title:
       "¿Listo para optimizar la gestión de tus equipos de gimnasio?",
     cta_subtitle:
@@ -187,7 +175,6 @@ const i18n = {
     form_success:
       "¡Gracias por tu interés! Nos pondremos en contacto pronto para coordinar tu demo.",
 
-    // Footer
     footer_tagline: "Gestión inteligente de equipos de gimnasio",
     f_company: "Empresa",
     f_solutions: "Soluciones",
@@ -208,7 +195,6 @@ const i18n = {
     cookies: "Política de cookies",
     rights_reserved: "Todos los derechos reservados.",
 
-    // Cookies & misc
     cookies_message:
       "Usamos cookies para mejorar tu experiencia en nuestro sitio web.",
     more_info: "Más información",
@@ -218,7 +204,6 @@ const i18n = {
   }
 };
 
-// 2) Utilidades
 function setBtnLabel(lang) {
   const btn = document.getElementById("language-toggle");
   if (btn) btn.textContent = lang === "en" ? "EN" : "ES";
@@ -247,9 +232,7 @@ function t(key) {
   return (i18n.es && i18n.es[key]) || "";
 }
 
-// 3) Marca elementos con claves i18n (no dependemos del texto)
 function addI18nAttributes() {
-  // Nav
   const mapSel = [
     [".nav-menu a[href='#start']", "nav_home"],
     [".nav-menu a[href='#features']", "nav_features"],
@@ -262,11 +245,9 @@ function addI18nAttributes() {
     if (el) el.setAttribute("data-i18n", key);
   });
 
-  // Header buttons
   const launchBtn = document.querySelector(".btn.btn-secondary");
   if (launchBtn) launchBtn.setAttribute("data-i18n", "launch_prototype");
 
-  // Hero
   const heroTitle = document.querySelector(".hero-content h2");
   const heroSub = document.querySelector(".hero-content p");
   const heroTry = document.querySelector(".hero-cta .btn-primary");
@@ -278,7 +259,6 @@ function addI18nAttributes() {
   if (heroHow) heroHow.setAttribute("data-i18n", "hero_how_works");
   if (trust) trust.setAttribute("data-i18n", "trust_us");
 
-  // For whom
   const fwTitle = document.querySelector("#for-whom .section-title");
   if (fwTitle) fwTitle.setAttribute("data-i18n", "for_whom_title");
   const cards = document.querySelectorAll("#for-whom .card");
@@ -295,7 +275,6 @@ function addI18nAttributes() {
     if (p) p.setAttribute("data-i18n", "for_whom_providers_desc");
   }
 
-  // Features
   const featTitle = document.querySelector("#features .section-title");
   if (featTitle) featTitle.setAttribute("data-i18n", "features_title");
   const f = document.querySelectorAll("#features .feature");
@@ -314,14 +293,12 @@ function addI18nAttributes() {
     if (p) p.setAttribute("data-i18n", fKeys[i][1]);
   });
 
-  // Benefits
   const benTitle = document.querySelector("#benefits .section-title");
   if (benTitle) benTitle.setAttribute("data-i18n", "benefits_title");
   const tabs = document.querySelectorAll(".benefits .tabs-header .tab-btn");
   if (tabs[0]) tabs[0].setAttribute("data-i18n", "benefits_tab_gyms");
   if (tabs[1]) tabs[1].setAttribute("data-i18n", "benefits_tab_providers");
 
-  // Benefits lists
   const gymsList = document.querySelectorAll("#gyms .benefit-item p");
   const gymsKeys = ["b_gym_1", "b_gym_2", "b_gym_3", "b_gym_4", "b_gym_5"];
   gymsList.forEach((p, i) => p.setAttribute("data-i18n", gymsKeys[i]));
@@ -330,7 +307,6 @@ function addI18nAttributes() {
   const provKeys = ["b_prov_1", "b_prov_2", "b_prov_3", "b_prov_4", "b_prov_5"];
   provList.forEach((p, i) => p.setAttribute("data-i18n", provKeys[i]));
 
-  // Video CTA
   const vTitle = document.querySelector("#video-demo .section-title");
   const vSub = document.querySelector("#video-demo .video-text p");
   const vBens = document.querySelectorAll(".video-benefit span");
@@ -347,7 +323,6 @@ function addI18nAttributes() {
   if (vInfoTitle) vInfoTitle.setAttribute("data-i18n", "vcta_video_title");
   if (vInfoDur) vInfoDur.setAttribute("data-i18n", "vcta_video_duration");
 
-  // How it works
   const howTitle = document.querySelector("#how-it-works .section-title");
   if (howTitle) howTitle.setAttribute("data-i18n", "how_title");
   const stepsH3 = document.querySelectorAll("#how-it-works .step-content h3");
@@ -357,7 +332,6 @@ function addI18nAttributes() {
   stepsH3.forEach((el, i) => el.setAttribute("data-i18n", sH3Keys[i]));
   stepsP.forEach((el, i) => el.setAttribute("data-i18n", sPKeys[i]));
 
-  // About
   const aboutTitle = document.querySelector("#about-us .section-title");
   if (aboutTitle) aboutTitle.setAttribute("data-i18n", "about_title");
   const missionH = document.querySelector(".mission h3");
@@ -369,7 +343,6 @@ function addI18nAttributes() {
   if (visionH) visionH.setAttribute("data-i18n", "vision_title");
   if (visionP) visionP.setAttribute("data-i18n", "vision_desc");
 
-  // Pricing
   const pTitle = document.querySelector("#pricing .section-title");
   if (pTitle) pTitle.setAttribute("data-i18n", "pricing_title");
   const pTabs = document.querySelectorAll("#pricing .tabs-header .tab-btn");
@@ -422,7 +395,6 @@ function addI18nAttributes() {
     });
   });
 
-  // Testimonials
   const testiTitle = document.querySelector(".testimonials .section-title");
   if (testiTitle) testiTitle.setAttribute("data-i18n", "testi_title");
   const testiPs = document.querySelectorAll(".testimonial-content > p");
@@ -434,7 +406,6 @@ function addI18nAttributes() {
   if (prevBtn) prevBtn.setAttribute("data-i18n-attr","aria-label:prev_testimonial");
   if (nextBtn) nextBtn.setAttribute("data-i18n-attr","aria-label:next_testimonial");
 
-  // CTA final + form
   const ctaH2 = document.querySelector(".cta-content h2");
   const ctaP = document.querySelector(".cta-content > p");
   const form = document.getElementById("demo-form");
@@ -455,7 +426,6 @@ function addI18nAttributes() {
   const successMsg = document.querySelector("#form-success p");
   if (successMsg) successMsg.setAttribute("data-i18n","form_success");
 
-  // Footer
   const tagline = document.querySelector(".footer-logo p");
   if (tagline) tagline.setAttribute("data-i18n","footer_tagline");
   const footMap = [
@@ -482,7 +452,6 @@ function addI18nAttributes() {
     if (el) el.setAttribute("data-i18n",key);
   });
 
-  // Cookie bar
   const cookieBar = document.querySelector(".cookie-consent p");
   if (cookieBar) {
     cookieBar.setAttribute("data-i18n-html","cookies_message|more_info");
@@ -492,14 +461,12 @@ function addI18nAttributes() {
   if (cookieAccept) cookieAccept.setAttribute("data-i18n","accept");
   if (cookieDecline) cookieDecline.setAttribute("data-i18n","decline");
 
-  // Back-to-top aria
   const backTop = document.getElementById("back-to-top");
   if (backTop) backTop.setAttribute("data-i18n-attr","aria-label:back_to_top");
 }
 
-// 4) Aplicar traducciones/restaurar original
 function applyLanguage(lang) {
-  // textos
+  
   document.querySelectorAll("[data-i18n]").forEach(el => {
     storeOriginal(el);
     if (lang === "en") return restoreOriginal(el);
@@ -513,7 +480,6 @@ function applyLanguage(lang) {
     }
   });
 
-  // atributos (ej. aria-label)
   document.querySelectorAll("[data-i18n-attr]").forEach(el => {
     const items = el.getAttribute("data-i18n-attr").split(",").map(s=>s.trim());
     items.forEach(spec=>{
@@ -530,9 +496,8 @@ function applyLanguage(lang) {
     });
   });
 
-  // bloques con HTML (cookies)
   document.querySelectorAll("[data-i18n-html]").forEach(el=>{
-    const spec = el.getAttribute("data-i18n-html"); // "cookies_message|more_info"
+    const spec = el.getAttribute("data-i18n-html"); 
     if (!el.hasAttribute("data-i18n-original-html")) {
       el.setAttribute("data-i18n-original-html", el.innerHTML);
     }
@@ -546,7 +511,6 @@ function applyLanguage(lang) {
     }
   });
 
-  // select de tipo de negocio
   const bt = document.getElementById("business-type");
   if (bt) {
     const selValue = bt.value;
@@ -555,7 +519,7 @@ function applyLanguage(lang) {
     const optTrainer = bt.querySelector("option[value='trainer']");
     const optProvider = bt.querySelector("option[value='provider']");
     const optOther = bt.querySelector("option[value='other']");
-    // guarda originales una vez
+    
     [defOpt,optGym,optTrainer,optProvider,optOther].forEach(op=>{
       if (op && !op.hasAttribute("data-i18n-original"))
         op.setAttribute("data-i18n-original", op.textContent);
@@ -574,7 +538,6 @@ function applyLanguage(lang) {
     bt.value = selValue;
   }
 
-  // footer rights (solo texto dentro del span)
   const rightsSpan = document.querySelector(".footer-bottom p span");
   if (rightsSpan) {
     storeOriginal(rightsSpan);
@@ -582,7 +545,6 @@ function applyLanguage(lang) {
     else rightsSpan.textContent = t("rights_reserved");
   }
 
-  // placeholders del formulario (aseguramos también)
   [["name","form_name"],["email","form_email"],["phone","form_phone"]].forEach(([id,key])=>{
     const el = document.getElementById(id);
     if (!el) return;
@@ -591,23 +553,21 @@ function applyLanguage(lang) {
     else el.placeholder = t(key);
   });
 
-  // botón de idioma
+  
   setBtnLabel(lang);
-  // atributo lang en <html>
+  
   document.documentElement.setAttribute("lang", lang);
 }
 
-// 5) Init
 document.addEventListener("DOMContentLoaded", () => {
-  // Marcamos elementos con data-i18n una única vez
+  
   addI18nAttributes();
 
-  // Lenguaje inicial
   const saved = localStorage.getItem("language");
-  const initial = saved || "en"; // EN por defecto (tu HTML está en inglés)
+  const initial = saved || "en"; 
   applyLanguage(initial);
 
-  // Toggle de idioma
+ 
   const toggle = document.getElementById("language-toggle");
   if (toggle) {
     toggle.addEventListener("click", function () {
