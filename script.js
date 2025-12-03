@@ -1,12 +1,12 @@
 ﻿
 const VIDEO_CONFIG = {
   main: {
-    youtubeId: 'NcfqZRuRflI',
+    youtubeId: 'ioxGTfr241U',
     placeholder: 'video-placeholder',
     iframe: 'youtube-embed'
   },
   team: {
-    youtubeId: '0000000000', 
+    youtubeId: 'mhkfPRqeAp0', 
     placeholder: 'team-video-placeholder',
     iframe: 'team-youtube-embed',
     fallback: 'no-video-message'
@@ -35,7 +35,7 @@ function playVideo(videoType) {
 
   placeholder.classList.add('video-loading');
 
-  const embedUrl = `https://www.youtube.com/embed/${config.youtubeId}?autoplay=1&rel=0`;
+  const embedUrl = `https://www.youtube-nocookie.com/embed/${config.youtubeId}?autoplay=1&rel=0`;
   const iframe = iframeWrap.querySelector('iframe');
   if (iframe) {
     iframe.src = embedUrl;
